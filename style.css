@@ -1,0 +1,39 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: #14906d;
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-box {
+    background: #000000;
+    padding: 25px;
+    border-radius: 50px;
+    width: 300px;
+    text-align: center;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+    background-color: yellow;
+    border-radius: 25px;
+}
+
+#message {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+p {
+    color: aqua;
+}

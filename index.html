@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-box">
+        <h1>🎯 Number Guessing Game</h1>
+
+        <div id="rangeBox">
+            <p>Enter Range (0 to N)</p>
+            <input type="number" id="range" min="1">
+            <button onclick="startGame()">Start Game</button>
+        </div>
+
+        <div id="gameBox" style="display:none;">
+            <p>Chances left: <span id="chances">3</span></p>
+            <input type="number" id="guess">
+            <button onclick="checkGuess()">Guess</button>
+            <p id="message"></p>
+        </div>
+        <br><br>
+
+        <div>
+            <h1>
+                Introduction to Play
+            </h1>
+            <p id="P">
+                First, enter a range (0 to N).
+                <br>
+
+                The system will randomly select a number within that range.
+                <br>
+                You will get 3 chances to guess the correct number.
+                <br>
+                After each wrong guess, the system will tell you whether the correct number is higher ⬆️ or lower ⬇️
+                than your guess.
+                <br>
+                If you guess the number correctly, you win the game! 🎉
+                <br>
+                If you fail after all 3 attempts, the correct number will be shown.
+            </p>
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
